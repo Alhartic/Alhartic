@@ -1,9 +1,7 @@
 <div align="center">
 
-<!-- Анимированная шапка в черно-красной палитре -->
-<!-- Совет: если захочешь поставить сюда настоящий самурайский/аниме GIF-баннер,
-     просто замени этот <img> на: <img src="assets/banner.gif" width="100%" /> -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:660708,100:e5383b&height=210&section=header&text=Alhartic&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Unity%20%26%20C%23%20Game%20Developer&descAlignY=62&descSize=18" width="100%" alt="Alhartic Header" />
+<!-- Верхний GIF-баннер (загрузи файл по пути assets/banner.gif) -->
+<img src="assets/banner.gif" alt="Alhartic Banner" width="100%" />
 
 <!-- Анимация печатающегося текста -->
 <a href="https://github.com/Alhartic">
@@ -13,7 +11,7 @@
 <br />
 
 <!-- Статус поиска работы и счетчик просмотров профиля -->
-<img src="https://img.shields.io/badge/Status-Open%20to%20Intern%20%2F+Junior%20Roles-E5383B?style=for-the-badge&logo=unity&logoColor=white" alt="Open to Work" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20Intern%20%2F%20Junior%20Roles-E5383B?style=for-the-badge&logo=unity&logoColor=white" alt="Open to Work" />
 <img src="https://komarev.com/ghpvc/?username=Alhartic&label=PROFILE%20VIEWS&color=BA181B&style=for-the-badge" alt="Profile Views" />
 
 </div>
@@ -104,7 +102,7 @@
 
 ## 📊 Battle Log
 
-<!-- 1. Анимированная красная змейка (заработает после настройки Action) -->
+<!-- 1. Анимированная красная змейка -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alhartic/Alhartic/output/github-contribution-grid-snake-dark.svg" />
@@ -130,26 +128,23 @@
 
 <br />
 
-<!-- 4. График активности коммитов (Activity Graph) -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alhartic&bg_color=0d1117&color=f5f3f4&line=e5383b&point=ffffff&area=true&area_color=ba181b&border_color=ba181b&hide_border=false" alt="Activity Graph" width="100%" />
-</div>
 
 ---
 
 ## 📫 Contact
 
 <div align="center">
-  <!-- Замени ссылки на свои реальные контакты -->
-  <a href="https://alhartic.itch.io">
+  <a href="https://alhartic.itch.io" target="_blank">
     <img src="https://img.shields.io/badge/Itch.io-161B22?style=for-the-badge&logo=itch.io&logoColor=E5383B" alt="Itch.io" />
   </a>
-  <a href="https://t.me/@Alhartik">
-    <img src="https://img.shields.io/badge/Telegram-161B22?style=for-the-badge&logo=telegram&logoColor=E5383B" alt="Telegram" />
+  <a href="https://t.me/Alhartic" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-@Alhartic-161B22?style=for-the-badge&logo=telegram&logoColor=E5383B" alt="Telegram" />
   </a>
-  <a href="alhimenkoartem2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=E5383B" alt="Email" />
+  <a href="mailto:alhimenkoartem2006@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Email%20Me-161B22?style=for-the-badge&logo=gmail&logoColor=E5383B" alt="Email" />
   </a>
+  <br /><br />
+  <code>alhimenkoartem2006@gmail.com</code>
 </div>
 
 <br />
